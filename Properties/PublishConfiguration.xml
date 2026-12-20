@@ -1,0 +1,49 @@
+<Publish>
+	<!--Leave empty for the first publish; Paradox Mods assigns it-->
+	<ModId Value="" />
+	<DisplayName Value="Automatic Sewage and Water Export" />
+	<ShortDescription Value="Sell surplus water, send out sewage and import water for grids without a pump, all without an outside pipe connection." />
+	<LongDescription>
+# Automatic Sewage and Water Export
+
+Trades water and sewage with neighbouring cities as if you had built an outside pipe connection, without building one.
+
+## What it does
+
+- **Exports surplus water.** Pumps that make more than the city uses sell the rest to neighbouring cities, and the income shows in the budget under Service Trade.
+- **Exports sewage.** Sewage that isn't treated is sent out of the city, at the usual cost.
+- **Imports water for grids without a pump.** A separate pipe grid with no pump of its own buys the water it needs.
+- **Keeps separate grids separate.** Each grid gets its own connection. Two grids are never linked to each other through the mod.
+- **Finds new grids by itself.** New pumps, outlets and pipe grids are picked up every few seconds of game time, including pumps that join the network through a road.
+- **No capacity limit.** It handles any output, including the 1,000,000 m³/month unique buildings.
+
+## Options
+
+- **Enable automatic export:** turn the mod on or off. Turning it off removes every connection the mod made. Real outside connections are not affected.
+- **Refresh connections:** removes every connection the mod made and makes them again. Use it if a network stops exporting.
+
+## Removing the mod
+
+The connections are saved with your city. Before you uninstall, turn off **Enable automatic export**, let the game run for a moment, and save.
+
+## Compatibility
+
+Works next to real outside pipe connections; grids that already have one are left alone. No game files or prefabs are changed.
+
+## Feedback
+
+Bug reports and suggestions are welcome in the [forum thread](https://forum.paradoxplaza.com/forum/threads/automatic-water-and-sewage-export-import-thread.1956156/).
+	</LongDescription>
+	<Thumbnail Value="Properties/Thumbnail.png" />
+	<Screenshot Value="Properties/Screenshots/00-hero.jpg" />
+	<Screenshot Value="Properties/Screenshots/01-export-water-without-connection.jpg" />
+	<Screenshot Value="Properties/Screenshots/02-separate-grids.jpg" />
+	<Screenshot Value="Properties/Screenshots/03-to-remove-the-need.jpg" />
+	<Screenshot Value="Properties/Screenshots/04-linked-grids-wont-import.jpg" />
+	<Screenshot Value="Properties/Screenshots/05-automatic-import.jpg" />
+	<Tag Value="Code Mod" />
+	<ForumLink Value="https://forum.paradoxplaza.com/forum/threads/automatic-water-and-sewage-export-import-thread.1956156/" />
+	<ExternalLink Type="github" Url="https://github.com/Azzadeltta/automatic-water-and-sewage-export-and-import" />
+	<GameVersion Value="1.7.*" />
+	<ModVersion Value="0.1.0" />
+</Publish>
