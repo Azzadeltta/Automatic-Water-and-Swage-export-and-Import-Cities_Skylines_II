@@ -1,6 +1,6 @@
 <Publish>
-	<!--Leave empty for the first publish; Paradox Mods assigns it-->
-	<ModId Value="" />
+	<!--Assigned by Paradox Mods on the first publish-->
+	<ModId Value="173226" />
 	<DisplayName Value="Automatic Sewage and Water Export" />
 	<ShortDescription Value="Sell surplus water, send out sewage and import water for grids without a pump, all without an outside pipe connection." />
 	<LongDescription>
@@ -45,5 +45,5 @@ Bug reports and suggestions are welcome in the [forum thread](https://forum.para
 	<ForumLink Value="https://forum.paradoxplaza.com/forum/threads/automatic-water-and-sewage-export-import-thread.1956156/" />
 	<ExternalLink Type="github" Url="https://github.com/Azzadeltta/automatic-water-and-sewage-export-and-import" />
 	<GameVersion Value="1.7.*" />
-	<ModVersion Value="0.1.0" />
+	<ModVersion Value="1.0.0" />
 </Publish>
